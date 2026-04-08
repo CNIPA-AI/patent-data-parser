@@ -1,0 +1,32 @@
+{
+  "name": "patent-data-parser",
+  "version": "1.0.0",
+  "description": "解析CNIPA/WIPO公开专利XML数据，输出结构化JSON",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "ts-node examples/basic.ts",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "patent", "parser", "cnipa", "wipo", "xml",
+    "知识产权", "专利", "专利数据", "专利解析"
+  ],
+  "author": "CNIPA.AI <dev@cnipa.ai>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CNIPA-AI/patent-data-parser"
+  },
+  "homepage": "https://cnipa.ai",
+  "dependencies": {
+    "fast-xml-parser": "^4.3.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.0.0"
+  }
+}
